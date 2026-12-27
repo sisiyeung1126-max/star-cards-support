@@ -12,7 +12,7 @@
     <header>
       <p class="kicker"><a href="index.html">Tiny Tram · 叮叮小電車</a> · app.yuebun.sikzi</p>
       <h1>私隱政策 · 隐私政策 · Privacy</h1>
-      <p>生效日期 · 生效日期 · Effective date: 2026-10-26</p>
+      <p>生效日期 · 生效日期 · Effective date: 2026-12-27</p>
       <nav class="lang" aria-label="Languages">
         <a href="#zh-Hant">繁體中文</a>
         <a href="#zh-Hans">简体中文</a>
@@ -23,54 +23,58 @@
 
     <article id="zh-Hant" lang="zh-Hant">
       <h2>繁體中文</h2>
-      <p>Tiny Tram（叮叮小電車）是給小朋友用的親子認字 App，對象大約 2.5 至 6 歲。這款 App 以前也曾稱為 Star Cards（繁星字卡）。App 裡家長可選的年齡是 3 歲或以下、3–4 歲，或 4 歲以上。這不是出生日期，也不是小朋友的姓名。沒有兒童帳號。套件識別碼是 <code>app.yuebun.sikzi</code>。</p>
-      <p>這份政策只描述這個版本的程式實際做的事。我們不從這款 App 收集個人資料。</p>
+      <p>Tiny Tram（叮叮小電車）是為約 2 至 6 歲學前幼兒與親子共讀設計的多語啟蒙 App，涵蓋魔法畫板與活畫世界、泥膠字卡與筆順、香港生活車站、ABC 英語繪本、123 點心數學、顏色與形狀工坊、彩虹音樂室及屋企人相片錄音。這款 App 以前也曾稱為 Star Cards（繁星字卡）。App 裡家長可選的年齡段為 3 歲或以下、3–4 歲，或 4 歲以上；這不是出生日期，也不是強制實名。沒有兒童帳號。iOS 與 Android 套件識別碼均為 <code>app.yuebun.sikzi</code>。</p>
+      <p>這份政策同時涵蓋 Tiny Tram 的 <strong>iOS（App Store）</strong> 與 <strong>Android（Google Play）</strong> 版本，並如實描述程式實際運作方式。我們不從這款 App 收集個人資料。</p>
 
       <h3>我們收集什麼</h3>
       <p>沒有第三方分析，沒有第三方廣告，沒有帳號，也沒有 App 伺服器。沒有任何資料傳給我們，也沒有傳給第三方。我們沒有付款伺服器。</p>
-      <p>隨 App 附上的私隱清單（PrivacyInfo.xcprivacy）寫明：不追蹤、追蹤網域是空的、收集的資料類型是空的。唯一申報的必要原因 API 是 UserDefaults（原因 CA92.1），用來把 App 自己的設定存在這部裝置。</p>
-      <p>程式裡沒有廣告 SDK、沒有第三方分析或崩潰回報、沒有廣告識別碼（IDFA），也不會要求追蹤許可。這個版本不會從 App 裡打開網站。</p>
+      <ul>
+        <li><strong>iOS 版本</strong>：隨 App 附上的私隱清單（<code>PrivacyInfo.xcprivacy</code>）寫明：不追蹤、追蹤網域是空的、收集的資料類型是空的；唯一申報的必要原因 API 是 UserDefaults（原因 CA92.1），用來把 App 自己的設定存在這部裝置。程式裡沒有廣告 SDK、沒有第三方分析或崩潰回報、沒有廣告識別碼（IDFA），亦不會要求追蹤許可。</li>
+        <li><strong>Android 版本</strong>：不含任何廣告或第三方追蹤 SDK；應用程式清單明確移除 Google 廣告識別碼權限（<code>com.google.android.gms.permission.AD_ID</code>），亦不存取相機、位置、聯絡人或相簿儲存權限。Google Play 資料安全（Data Safety）申報為「不收集資料，亦不與第三方共享資料」。</li>
+      </ul>
 
       <h3>只存在這部裝置的資料</h3>
-      <p>這部 iPhone 的 UserDefaults 記住家長設定、年齡段（3 歲或以下、3–4 歲，或 4 歲以上；不是出生日期，也不是姓名）、學習進度、每日免費題數，以及叮叮字字車進度（鍵名 <code>yuebun.wordtram.progress</code>）。這些都留在這部裝置。</p>
-      <p>設定與學習進度（鍵名 <code>yuebun-sikzi-state-v2</code>）包括：是否完成第一次設定、年齡段、畫面文字（繁體、簡體或英文）、朗讀語音、每次大約玩幾張、是否只看圖不朗讀、看過哪些字、未完成的一局、今日星星和重玩紀錄、ABC、數字、顏色和字卡進度、家長選擇的意向和所在地區、每日免費題數，以及這部裝置上 Pro 是否已開的本地標記。每日免費題數記的是安裝日、目前的本地日期，以及當天完成了多少項。購買是否仍然有效，以這部裝置上的 Apple StoreKit 為準，不是以那個本地標記為準。</p>
-      <p>叮叮字字車進度記住哪些目錄字卡已經上車、複習安排、搭過幾次、今天的小結（只是目錄字卡編號，不是錄音）、家長有沒有開啟「講個字叫醒乘客」，以及鈴鐺會不會輪換語言。</p>
-      <p>這個版本不會寫入 <code>yuebun.playland.progress</code>。如果以前的安裝留下這個鍵，刪除本機進度時仍然會清掉。</p>
-      <p>App 不會詢問兒童的姓名、電郵或電話。Info.plist 沒有相機或定位的用途說明。App 不用相機或定位。</p>
-      <p>咪高峰和語音辨識只在家長開啟「講個字叫醒乘客」之後使用。辨識強制在裝置上（requiresOnDeviceRecognition）。聲音不會儲存，也不會上傳。如果裝置上不能做離線辨識，就不會開始聆聽。</p>
-      <p>家人相片：一張家人卡一張相片。App 存成 1024 像素的 JPEG，沒有 EXIF，也沒有 GPS，放在 Application Support/family-photos。這個資料夾排除 iCloud 備份。相片不會上傳。</p>
-      <p>家長可以在家長設定把今天的叮叮字字車小結存進這部裝置的相簿，或交給系統分享表。App 不會上傳。</p>
-      <p>家長用系統分享功能時，分享圖（同你確認加入嘅相片或錄音）可以經你揀嘅 App 離開呢部機。我哋唔收集、唔上傳呢啲內容。</p>
-
-      <h3>語音</h3>
-      <p>朗讀在裝置上完成，不會上傳。字卡粵語可以播放包在 App 裡的預錄聲音檔（工作室合成，不是現場人聲）。普通話和英語使用 iPhone 自己的語音（AVSpeechSynthesizer）。播放這些聲音不會用咪高峰。</p>
-
-      <h3>購買</h3>
-      <p>付款由 Apple 處理。我們收不到信用卡號碼、帳單地址或其他付款資料。</p>
-      <p>現正發售的是自動續訂：一年 <code>app.yuebun.sikzi.pro.yearly</code>，一個月 <code>app.yuebun.sikzi.pro.monthly</code>。沒有試用。訂閱會一直續期，直到你在 Apple 取消。舊的終身產品 <code>app.yuebun.sikzi.pro.lifetime</code> 已不再發售；如果 Apple 仍然承認舊收據，該收據仍然可以開啟 Pro。</p>
-      <p>唯一會自動連網的是 Apple 的 StoreKit，用來查訂閱價錢、完成購買、還原購買，以及打開訂閱管理。App 收不到付款卡資料。那是 Apple 的服務。價錢問不到時，畫面留空。</p>
-
-      <h3>家長閘</h3>
-      <p>以下動作之前，App 會先出一條加法，要家長算出兩個一位數的和。這個和至少是 10，所以只輸入一個數字不會通過。答對後要按 OK。</p>
+      <p>所有設定、學習進度、畫作、家人相片與親聲錄音都<strong>只儲存在這部裝置的應用程式私密空間</strong>，不會上傳至我們的伺服器：</p>
       <ul>
-        <li>從主頁齒輪進入家長設定（這次答案在大約 90 秒內，可以給平常的畫面切換再用）</li>
-        <li>打開付費頁、購買、還原購買、管理訂閱</li>
-        <li>打開 App 內的條款與私隱頁</li>
-        <li>刪除本機進度</li>
+        <li><strong>學習進度與多孩童檔案</strong>：在 iOS 上儲存於裝置本機的 UserDefaults（鍵名 <code>yuebun-sikzi-state-v2</code>、<code>yuebun.wordtram.progress</code> 等）與本機檔案；在 Android 上儲存於裝置本機的 Room 資料庫、Jetpack DataStore 及私密資料夾（包括最多 3 位小朋友的自訂稱呼與年齡段、介面語言與朗讀語音、字卡與筆順進度、叮叮車站紀錄與貼紙、魔法畫作與活畫世界作品、ABC、123、顏色形狀、彩虹音樂室進度、每日免費題數、護眼休息計時，以及本機 Pro 狀態快取）。訂閱是否有效始終以裝置上的 Apple StoreKit 或 Google Play Billing 回報為準。</li>
+        <li><strong>家人相片</strong>：iOS 端存成 1024 像素、已移除 EXIF 與 GPS 元資料的 JPEG 放在 <code>Application Support/family-photos</code>（已排除 iCloud 備份）。Android 端使用系統相片選擇器（Android Photo Picker / <code>PickVisualMedia</code>）匯入，<strong>不申請</strong> <code>READ_MEDIA_IMAGES</code> 或外部儲存權限，並於本機即時裁切且自動清除 EXIF 與 GPS 後存於 <code>filesDir/family_photos</code>。相片不會上傳。</li>
+        <li><strong>咪高峰與語音</strong>：iOS 版本之「講個字叫醒乘客」語音辨識強制離線於裝置上完成（<code>requiresOnDeviceRecognition</code>），不會儲存或上傳。家長在「屋企人工作室」自行錄製的親聲字卡語音（<code>RECORD_AUDIO</code> 權限為選用，僅在家長通過算術家長閘並主動按下錄音鍵時才向系統請求）僅存於裝置本機私密空間（Android 位於 <code>filesDir/home_voice</code>），絕不上傳。</li>
+        <li><strong>本機匯出與系統分享</strong>：家長通過家長閘後，可於本機離線生成並透過系統分享介面傳送字卡練習紙 PDF、作品珍藏明信片 PNG、10 秒屋企人拼圖短片 MP4 或車站小結。只有在家長主動確認並選擇分享目標 App 時，該匯出檔案才會離開裝置；我們不會收集或上傳這些內容。</li>
       </ul>
-      <p>購買、還原、付費頁、管理訂閱、條款、私隱和刪除進度，每一次都會再問，不會沿用那 90 秒。</p>
+      <p>App 不會詢問兒童的真實全名、電郵、電話或精確位置，亦不使用相機或定位功能。</p>
 
-      <h3>兒童私隱</h3>
-      <p>美國《兒童線上私隱保護法》（COPPA）：我們不向兒童收集個人資料。沒有兒童帳號，沒有廣告，沒有行為廣告，也沒有第三方追蹤。購買由家長經 Apple 完成。</p>
-      <p>配合 Apple 兒童類別的做法：購買和家長功能在家長閘後面，沒有第三方廣告或分析，這個版本沒有從 App 連出網站。這份政策並不表示 Apple 已經把 App 核定為兒童類別。</p>
-      <p>香港《個人資料（私隱）條例》（第 486 章）：App 不把個人資料傳給我們，所以我們並不持有從 App 收集到的兒童個人資料。如果你用下面的電郵或 GitHub Issues 聯絡我們，你送出的內容是你自己選擇提供的資料。電郵由收件的電郵服務保存；GitHub Issues 由 GitHub 按其條款保存。請盡量不要在電郵或議題裡寫兒童的全名或其他個人資料。</p>
+      <h3>語音與音色</h3>
+      <p>所有朗讀與音樂均於裝置本機離線完成，不會上傳。預錄工作室語音（粵語、普通話、台灣國語及英式英語）直接封裝於 App 內；部分語言與繪本可配合系統內置語音合成（iOS <code>AVSpeechSynthesizer</code>／Android <code>TextToSpeech</code>），彩虹音樂室則以裝置本機音頻合成播放。播放聲音不會啟用咪高峰。</p>
+
+      <h3>購買與訂閱</h3>
+      <p>所有付款均由 Apple（iOS）或 Google Play（Android）直接處理。我們不會收到您的信用卡號碼、帳單地址或其他付款資料。</p>
+      <ul>
+        <li><strong>iOS（App Store / StoreKit）</strong>：現正發售自動續訂年費方案 <code>app.yuebun.sikzi.pro.yearly</code> 及月費方案 <code>app.yuebun.sikzi.pro.monthly</code>（視乎 App Store 頁顯示之方案與優惠，續訂直至您於 Apple 取消為止）。舊的終身產品 <code>app.yuebun.sikzi.pro.lifetime</code> 已不再發售；若 Apple 仍承認舊收據，該收據仍可開啟 Pro。</li>
+        <li><strong>Android（Google Play Billing）</strong>：發售自動續訂訂閱 <code>tiny_tram_pro</code>，提供年費基礎方案 <code>yearly-plan</code>（附 7 天免費試用優惠 <code>free-trial-7d</code>，實際價格與試用資格以 Google Play 結帳畫面顯示為準）及月費基礎方案 <code>monthly-plan</code>。訂閱會自動續期，直至您於 Google Play 取消為止。</li>
+      </ul>
+      <p>App 唯一自動連網的系統服務是 Apple StoreKit 或 Google Play Billing，僅用於查詢當地價格、完成購買、處理待定交易、還原購買及開啟官方訂閱管理或優惠碼兌換頁。</p>
+
+      <h3>家長閘（Parent Gate）</h3>
+      <p>以下家長專用動作前，App 均會先顯示兩位一位數加法算術題（和為 10 至 18，必須輸入兩位數並手動按「確定」確認，絕不自動送出）：</p>
+      <ul>
+        <li>進入「家長中心／設定」</li>
+        <li>打開付費頁、購買、還原購買、管理訂閱、兌換優惠碼</li>
+        <li>於 App 內檢視私隱政策／使用條款，或開啟本外部私隱支援網頁（僅於通過家長閘後開啟）</li>
+        <li>匯出 PDF 練習紙、作品明信片或 10 秒屋企人短片</li>
+        <li>在屋企人工作室錄製親聲語音或刪除全部本機進度、相片與錄音</li>
+      </ul>
+
+      <h3>兒童私隱合規</h3>
+      <p><strong>美國《兒童線上私隱保護法》（COPPA）</strong>：我們不向兒童收集任何個人資料，無兒童帳號、無廣告、無行為定向廣告、無第三方追蹤，購買均由家長經 Apple 或 Google Play 完成。</p>
+      <p><strong>Apple 兒童類別與 Google Play 親子政策（Families Policy）</strong>：本 App 面向 5 歲及以下兒童與親子共讀；所有購買、家長設定、匯出與外部網頁連結均置於家長閘之後，零廣告、零第三方追蹤 SDK，Android 版已明確移除 <code>AD_ID</code>。</p>
+      <p><strong>香港《個人資料（私隱）條例》（第 486 章）</strong>：App 不會向我們傳送個人資料，因此我們並不持有任何經 App 收集的兒童個人資料。如您主動透過下方電郵或 GitHub Issues 聯絡我們，您所提供之聯絡內容僅作客戶支援用途，請盡量避免在訊息內填寫兒童真實全名或其他個人資料。</p>
 
       <h3>怎樣刪除資料</h3>
       <ol>
-        <li>在 App 裡：主頁齒輪、通過家長閘、打開家長設定，再按「刪除本機進度」。App 會再問一次家長閘，然後刪除本機的 UserDefaults 資料、任何留下的 <code>yuebun.playland.progress</code>，以及家人相片檔，並回到歡迎畫面。</li>
-        <li>刪除 App：從 iPhone 刪除 Tiny Tram（叮叮小電車），本機資料會隨 App 一起刪除。</li>
+        <li><strong>在 App 內一鍵刪除</strong>：從主頁進入家長設定（通過家長閘），點選「刪除本機進度／刪除全部學習進度與錄音」並再次通過家長閘，即可徹底清除裝置本機全部設定、學習進度、畫作、家人相片與親聲錄音，並回到歡迎畫面。</li>
+        <li><strong>解除安裝 App</strong>：從您的 iPhone、iPad 或 Android 裝置移除 Tiny Tram（叮叮小電車），所有儲存於本機應用程式私密空間的資料將隨之完全刪除。</li>
       </ol>
-      <p>家長可以刪除這部裝置上的資料。這不會取消 Apple 訂閱。清除本機進度之後，App 會再向 Apple 查詢這部裝置的購買資格。同一個 Apple ID 如果仍然擁有訂閱，Pro 可以再次顯示為已開啟。要停止付費，請在 Apple 的訂閱項目裡取消。做法寫在<a href="support.html#zh-Hant">支援頁</a>。</p>
+      <p>刪除本機資料或移除 App 不會自動取消有效的 Apple 或 Google Play 訂閱；如欲停止續費，請前往對應平台取消訂閱，詳情請見<a href="support.html#zh-Hant">支援頁</a>。</p>
 
       <h3>聯絡</h3>
       <p>電郵：<a href="mailto:sisiyeung1126@icloud.com">sisiyeung1126@icloud.com</a></p>
@@ -79,53 +83,58 @@
 
     <article id="zh-Hans" lang="zh-Hans">
       <h2>简体中文</h2>
-      <p>Tiny Tram（叮叮小电车）是给孩子使用的亲子认字 App，对象大约 2.5 至 6 岁。这款 App 以前也曾称为 Star Cards（繁星字卡）。App 里家长可选的年龄是 3 岁或以下、3–4 岁，或 4 岁以上。这不是出生日期，也不是孩子的姓名。没有儿童账号。套装标识是 <code>app.yuebun.sikzi</code>。</p>
-      <p>这份政策只描述这个版本的程序实际做的事。我们不从这款 App 收集个人资料。</p>
+      <p>Tiny Tram（叮叮小电车）是为约 2 至 6 岁学前幼儿与亲子共读设计的多语启蒙 App，涵盖魔法画板与活画世界、泥胶字卡与笔顺、香港生活车站、ABC 英语绘本、123 点心数学、颜色与形状工坊、彩虹音乐室及家人相片录音。这款 App 以前也曾称为 Star Cards（繁星字卡）。App 里家长可选的年龄段为 3 岁或以下、3–4 岁，或 4 岁以上；这不是出生日期，也不要求实名。没有儿童账号。iOS 与 Android 套装标识均为 <code>app.yuebun.sikzi</code>。</p>
+      <p>这份政策同时涵盖 Tiny Tram 的 <strong>iOS（App Store）</strong> 与 <strong>Android（Google Play）</strong> 版本，如实描述程序实际运作方式。我们不从这款 App 收集个人资料。</p>
 
       <h3>我们收集什么</h3>
       <p>没有第三方分析，没有第三方广告，没有账号，也没有 App 服务器。没有任何资料传给我们，也没有传给第三方。我们没有付款服务器。</p>
-      <p>随 App 附上的隐私清单（PrivacyInfo.xcprivacy）写明：不追踪、追踪域名是空的、收集的数据类型是空的。唯一申报的必要原因 API 是 UserDefaults（原因 CA92.1），用来把 App 自己的设定存在这部装置。</p>
-      <p>程序里没有广告 SDK、没有第三方分析或崩溃报告、没有广告标识符（IDFA），也不会要求追踪许可。这个版本不会从 App 里打开网站。</p>
+      <ul>
+        <li><strong>iOS 版本</strong>：随 App 附上的隐私清单（<code>PrivacyInfo.xcprivacy</code>）写明：不追踪、追踪域名是空的、收集的数据类型是空的；唯一申报的必要原因 API 是 UserDefaults（原因 CA92.1），用于将 App 设定保存在本机。不含广告 SDK、第三方分析或崩溃报告、广告标识符（IDFA），也不会请求追踪许可。</li>
+        <li><strong>Android 版本</strong>：不含任何广告或第三方追踪 SDK；应用清单明确移除 Google 广告标识符权限（<code>com.google.android.gms.permission.AD_ID</code>），且不申请相机、定位、通讯录或相册存储权限。Google Play 数据安全（Data Safety）申报为「不收集任何数据，亦不与第三方共享数据」。</li>
+      </ul>
 
       <h3>只存在这部装置的数据</h3>
-      <p>这部 iPhone 的 UserDefaults 记住家长设定、年龄段（3 岁或以下、3–4 岁，或 4 岁以上；不是出生日期，也不是姓名）、学习进度、每日免费题数，以及叮叮字字车进度（键名 <code>yuebun.wordtram.progress</code>）。这些都留在这部装置。</p>
-      <p>设定与学习进度（键名 <code>yuebun-sikzi-state-v2</code>）包括：是否完成第一次设定、年龄段、画面文字（繁体、简体或英文）、朗读语音、每次大约玩几张、是否只看图不朗读、看过哪些字、未完成的一局、今日星星和重玩记录、ABC、数字、颜色和字卡进度、家长选择的意向和所在地区、每日免费题数，以及这部装置上 Pro 是否已开的本地标记。每日免费题数记的是安装日、目前的本地日期，以及当天完成了多少项。购买是否仍然有效，以这部装置上的 Apple StoreKit 为准，不以那个本地标记为准。</p>
-      <p>叮叮字字车进度记住哪些目录字卡已经上车、复习安排、搭过几次、今天的小结（只是目录字卡编号，不是录音）、家长有没有打开「说个字叫醒乘客」，以及铃铛会不会轮换语言。</p>
-      <p>这个版本不会写入 <code>yuebun.playland.progress</code>。如果以前的安装留下这个键，删除本机进度时仍然会清掉。</p>
-      <p>App 不会询问孩子的姓名、电邮或电话。Info.plist 没有相机或定位的用途说明。App 不用相机或定位。</p>
-      <p>麦克风和语音识别只在家长打开「说个字叫醒乘客」之后使用。识别强制在装置上（requiresOnDeviceRecognition）。声音不会保存，也不会上传。如果装置上不能做离线识别，就不会开始聆听。</p>
-      <p>家人相片：一张家人卡一张相片。App 存成 1024 像素的 JPEG，没有 EXIF，也没有 GPS，放在 Application Support/family-photos。这个文件夹排除 iCloud 备份。相片不会上传。</p>
-      <p>家长可以在家长设定把今天的叮叮字字车小结存进这部装置的相册，或交给系统分享表。App 不会上传。</p>
-
-      <h3>语音</h3>
-      <p>朗读在装置上完成，不会上传。字卡粤语可以播放包在 App 里的预录声音文件（工作室合成，不是现场人声）。普通话和英语使用 iPhone 自己的语音（AVSpeechSynthesizer）。播放这些声音不会用麦克风。</p>
-
-      <h3>购买</h3>
-      <p>付款由 Apple 处理。我们收不到信用卡号码、账单地址或其他付款资料。</p>
-      <p>现在发售的是自动续订：一年 <code>app.yuebun.sikzi.pro.yearly</code>，一个月 <code>app.yuebun.sikzi.pro.monthly</code>。没有试用。订阅会一直续期，直到你在 Apple 取消。旧的终身产品 <code>app.yuebun.sikzi.pro.lifetime</code> 已不再发售；如果 Apple 仍然承认旧收据，该收据仍然可以开启 Pro。</p>
-      <p>唯一会自动联网的是 Apple 的 StoreKit，用来查订阅价钱、完成购买、恢复购买，以及打开订阅管理。App 收不到付款卡资料。那是 Apple 的服务。价钱问不到时，画面留空。</p>
-
-      <h3>家长闸</h3>
-      <p>以下动作之前，App 会先出一道加法，要家长算出两个一位数的和。这个和至少是 10，所以只输入一个数字不会通过。答对后要按 OK。</p>
+      <p>所有设定、学习进度、画作、家人照片与亲声录音都<strong>只存储在这部装置的应用私有空间</strong>，绝不上传至外部服务器：</p>
       <ul>
-        <li>从主页齿轮进入家长设定（这次答案在大约 90 秒内，可以给平常的画面切换再用）</li>
-        <li>打开付费页、购买、恢复购买、管理订阅</li>
-        <li>打开 App 内的条款与隐私页</li>
-        <li>删除本机进度</li>
+        <li><strong>学习进度与多儿童档案</strong>：在 iOS 上保存于本机 UserDefaults（键名 <code>yuebun-sikzi-state-v2</code>、<code>yuebun.wordtram.progress</code> 等）与本机文件；在 Android 上保存于本机 Room 数据库、Jetpack DataStore 及私有目录（包含最多 3 位孩子的自定义称呼与年龄段、文字与语音设定、字卡与笔顺进度、叮叮车站记录与贴纸、魔法画作、ABC、123、颜色形状、彩虹音乐室进度、每日免费题数、护眼休息计时及本机 Pro 状态缓存）。订阅是否有效始终以 Apple StoreKit 或 Google Play Billing 的实时状态为准。</li>
+        <li><strong>家人照片</strong>：iOS 端保存为 1024 像素、已去除 EXIF 与 GPS 元数据的 JPEG 于 <code>Application Support/family-photos</code>（排除 iCloud 备份）。Android 端使用系统照片选择器（Android Photo Picker / <code>PickVisualMedia</code>）导入，<strong>不申请</strong> <code>READ_MEDIA_IMAGES</code> 或外部存储权限，并在本机裁剪及自动移除 EXIF 与 GPS 后保存于 <code>filesDir/family_photos</code>。照片不会上传。</li>
+        <li><strong>麦克风与语音</strong>：iOS 版「说个字叫醒乘客」语音识别强制在装置离线完成（<code>requiresOnDeviceRecognition</code>），不保存也不上传。家长在「家人工作室」录制的亲声语音（<code>RECORD_AUDIO</code> 为可选权限，仅在通过家长闸并按下录音键时按需请求）仅存于装置本机私有目录（Android 位于 <code>filesDir/home_voice</code>），绝不上传。</li>
+        <li><strong>本机导出与系统分享</strong>：家长通过家长闸后，可在本机离线生成练习纸 PDF、作品明信片 PNG、10 秒家人拼图短片 MP4 或车站小结，并由家长自行决定是否通过系统分享面板发送。我们不会收集或上传这些内容。</li>
       </ul>
-      <p>购买、恢复、付费页、管理订阅、条款、隐私和删除进度，每一次都会再问，不会沿用那 90 秒。</p>
+      <p>App 不会询问孩子的真实姓名、电邮、电话或定位，也不使用相机或定位功能。</p>
 
-      <h3>儿童隐私</h3>
-      <p>美国《儿童在线隐私保护法》（COPPA）：我们不向儿童收集个人资料。没有儿童账号，没有广告，没有行为广告，也没有第三方追踪。购买由家长经 Apple 完成。</p>
-      <p>配合 Apple 儿童类别的做法：购买和家长功能在家长闸后面，没有第三方广告或分析，这个版本没有从 App 连出网站。这份政策并不表示 Apple 已经把 App 核定为儿童类别。</p>
-      <p>香港《个人资料（私隐）条例》（第 486 章）：App 不把个人资料传给我们，所以我们并不持有从 App 收集到的儿童个人资料。如果你用下面的电邮或 GitHub Issues 联络我们，你送出的内容是你自己选择提供的资料。电邮由收件的电邮服务保存；GitHub Issues 由 GitHub 按其条款保存。请尽量不要在电邮或议题里写儿童的全名或其他个人资料。</p>
+      <h3>语音与音色</h3>
+      <p>所有朗读与音乐均在装置本机离线完成，不会上传。工作室预录语音（粤语、普通话、台湾国语与英式英语）打包于 App 内；部分语言与绘本可配合系统内置语音合成（iOS <code>AVSpeechSynthesizer</code>／Android <code>TextToSpeech</code>），彩虹音乐室使用装置本机音频合成播放。播放声音不会使用麦克风。</p>
+
+      <h3>购买与订阅</h3>
+      <p>所有付款均由 Apple（iOS）或 Google Play（Android）直接处理。我们收不到您的信用卡号码、账单地址或其他付款信息。</p>
+      <ul>
+        <li><strong>iOS（App Store / StoreKit）</strong>：现正发售自动续订年费 <code>app.yuebun.sikzi.pro.yearly</code> 与月费 <code>app.yuebun.sikzi.pro.monthly</code>（实际价格与优惠以 App Store 页面显示为准，直至您在 Apple 取消）。旧终身产品 <code>app.yuebun.sikzi.pro.lifetime</code> 已停止发售；若 Apple 仍承认旧收据，仍可开启 Pro。</li>
+        <li><strong>Android（Google Play Billing）</strong>：发售自动续订订阅 <code>tiny_tram_pro</code>，提供年费方案 <code>yearly-plan</code>（附 7 天免费试用优惠 <code>free-trial-7d</code>，具体价格与资格以 Google Play 结账界面为准）及月费方案 <code>monthly-plan</code>。订阅会自动续期，直至您在 Google Play 取消。</li>
+      </ul>
+      <p>App 唯一会自动联网的服务是 Apple StoreKit 或 Google Play Billing，用于查询价格、完成购买、处理待处理交易、恢复购买及打开官方订阅管理或优惠码兑换页。</p>
+
+      <h3>家长闸（Parent Gate）</h3>
+      <p>执行以下家长操作前，App 会先出示一道两位一位数加法算术题（和为 10 至 18，须手动点击确认，不会自动提交）：</p>
+      <ul>
+        <li>进入「家长中心／设定」</li>
+        <li>打开付费页、购买、恢复购买、管理订阅、兑换优惠码</li>
+        <li>查看隐私政策／使用条款或打开本外部支持网页（仅在通过家长闸后打开）</li>
+        <li>导出 PDF 练习纸、作品明信片或 10 秒家人短片</li>
+        <li>录制家人亲声语音或删除全部本机进度、照片与录音</li>
+      </ul>
+
+      <h3>儿童隐私合规</h3>
+      <p><strong>美国《儿童在线隐私保护法》（COPPA）</strong>：我们不向儿童收集个人资料，无儿童账号、无广告、无行为广告、无第三方追踪，购买均由家长经 Apple 或 Google Play 完成。</p>
+      <p><strong>Apple 儿童类别与 Google Play 亲子政策（Families Policy）</strong>：本 App 面向 5 岁及以下幼儿与亲子共读；购买、家长设定、导出与外部链接均受家长闸保护，零广告、零第三方追踪 SDK，Android 版已明确移除 <code>AD_ID</code>。</p>
+      <p><strong>香港《个人资料（私隐）条例》（第 486 章）</strong>：App 不向我们传送个人资料，因此我们不持有任何经 App 收集的儿童个人资料。如您通过电邮或 GitHub Issues 联系我们，请尽量避免在消息中填写儿童全名或其他个人资料。</p>
 
       <h3>怎样删除数据</h3>
       <ol>
-        <li>在 App 里：主页齿轮、通过家长闸、打开家长设定，再按「删除本机进度」。App 会再问一次家长闸，然后删除本机的 UserDefaults 数据、任何留下的 <code>yuebun.playland.progress</code>，以及家人相片文件，并回到欢迎画面。</li>
-        <li>删除 App：从 iPhone 删除 Tiny Tram（叮叮小电车），本机数据会随 App 一起删除。</li>
+        <li><strong>在 App 内一键删除</strong>：从主页进入家长设定（通过家长闸），点击「删除本机进度／删除全部学习进度与录音」并再次通过家长闸，即可彻底清除本机全部设定、学习进度、画作、家人照片与录音，并返回欢迎页面。</li>
+        <li><strong>卸载 App</strong>：从 iPhone、iPad 或 Android 装置卸载 Tiny Tram（叮叮小电车），所有本机私有数据会随 App 一并删除。</li>
       </ol>
-      <p>家长可以删除这部装置上的数据。这不会取消 Apple 订阅。清除本机进度之后，App 会再向 Apple 查询这部装置的购买资格。同一个 Apple ID 如果仍然拥有订阅，Pro 可以再次显示为已开启。要停止付费，请在 Apple 的订阅项目里取消。做法写在<a href="support.html#zh-Hans">支持页</a>。</p>
+      <p>删除本机数据或卸载 App 不会自动取消 Apple 或 Google Play 订阅。要停止续费，请在对应平台取消订阅，步骤请见<a href="support.html#zh-Hans">支持页</a>。</p>
 
       <h3>联络</h3>
       <p>电邮：<a href="mailto:sisiyeung1126@icloud.com">sisiyeung1126@icloud.com</a></p>
@@ -134,54 +143,58 @@
 
     <article id="en" lang="en">
       <h2>English</h2>
-      <p>Tiny Tram is a parent-and-child word-card app for young children, about 2.5 to 6 years old. This app was previously referred to as Star Cards (繁星字卡). Inside the app, a parent chooses an age band of 3 or under, 3–4, or 4 and up. That is not a birth date or the child’s name. There is no child account. The bundle identifier is <code>app.yuebun.sikzi</code>.</p>
-      <p>This policy describes only what this version of the app actually does. We do not collect personal data from the app.</p>
+      <p>Tiny Tram is a multilingual early-learning app for preschool children (about 2 to 6 years old) and shared family reading, spanning Magic Drawing &amp; Living World, 3D clay flashcards &amp; stroke practice, Hong Kong life tram stations, ABC phonics storybooks, 123 Dim Sum math, Colours &amp; Shapes Workshop, Rainbow Music Room, and Family Photo &amp; Voice cards. This app was previously referred to as Star Cards (繁星字卡). Inside the app, a parent selects an age band (3 or under, 3–4, or 4 and up), which is not a birth date or legal name. There is no child account. Both the iOS bundle ID and Android application ID are <code>app.yuebun.sikzi</code>.</p>
+      <p>This policy covers both the <strong>iOS (App Store)</strong> and <strong>Android (Google Play)</strong> editions of Tiny Tram and describes accurately what the app does. We do not collect personal data from the app.</p>
 
       <h3>What we collect</h3>
-      <p>There is no third-party analytics, no third-party ads, no account, and no app server. Nothing is sent to us or to a third party. We do not run a payment server.</p>
-      <p>The privacy manifest shipped in the app (PrivacyInfo.xcprivacy) says tracking is off, the tracking-domain list is empty, and the collected-data list is empty. The only declared required-reason API is UserDefaults (reason CA92.1), used to keep the app’s own settings on the device.</p>
-      <p>The code has no advertising SDK, no third-party analytics or crash reporting, and no advertising identifier (IDFA). It does not ask for tracking permission. This version does not open websites from inside the app.</p>
+      <p>There is no third-party analytics, no third-party advertising, no account system, and no app or payment server. Nothing is transmitted to us or to third parties.</p>
+      <ul>
+        <li><strong>iOS edition:</strong> The bundled privacy manifest (<code>PrivacyInfo.xcprivacy</code>) declares tracking off, no tracking domains, and no collected data types. The only declared required-reason API is UserDefaults (reason CA92.1) for on-device preferences. There is no ad SDK, crash reporter, analytics SDK, or IDFA, and no tracking permission request.</li>
+        <li><strong>Android edition:</strong> Contains zero ad networks and zero third-party analytics or tracking SDKs. The app manifest explicitly removes <code>com.google.android.gms.permission.AD_ID</code> (<code>tools:node="remove"</code>), does not use Advertising ID, and requests no camera, location, contacts, or gallery/storage permissions. Our Google Play Data Safety declaration is “No data collected” and “No data shared”.</li>
+      </ul>
 
-      <h3>What stays on the device</h3>
-      <p>On-device UserDefaults keeps parent settings, the age band (3 or under, 3–4, or 4 and up; not a birth date or a name), learning progress, the daily free-play count, and Word Tram progress (key <code>yuebun.wordtram.progress</code>). Those stay on the device.</p>
-      <p>Settings and learning progress (key <code>yuebun-sikzi-state-v2</code>) include: whether first-run setup is done, the age band, the on-screen script (Traditional Chinese, Simplified Chinese, or English), the speaking voice, about how many cards in a session, whether pictures play without speech, which cards have been seen, an unfinished round, today’s stars and replay record, ABC, number, colour, and word-card progress, the parent’s intent and home-region choices, the daily free-play count, and a local flag that Pro is on for this device. The daily free-play count is the install day, the current local day, and how many items were finished that day. Whether a purchase is still valid comes from Apple StoreKit on the device, not from that local flag.</p>
-      <p>Word Tram progress remembers which catalog cards have boarded, a review schedule, the ride count, today’s recap as catalog card ids (not a recording), whether speak-to-wake is on, and whether the bell cycles language.</p>
-      <p>This version does not write <code>yuebun.playland.progress</code>. Delete local progress still removes that old key if a previous install left it.</p>
-      <p>The app does not ask for a child’s name, email, or phone number. Info.plist has no camera or location purpose strings. The app does not use the camera or location.</p>
-      <p>The microphone and speech recognition are used only after a parent turns on “say a word to wake a passenger.” Recognition is forced on-device (requiresOnDeviceRecognition). Audio is not saved and not uploaded. If on-device recognition is unavailable, listening does not start.</p>
-      <p>Family photos: one photo per card, saved as a 1024-pixel JPEG with no EXIF and no GPS, in Application Support/family-photos. That folder is excluded from iCloud backup. The photo is not uploaded.</p>
-      <p>From Parent settings, a parent may save today’s Word Tram recap into Photos on this device, or hand it to the system share sheet. The app does not upload it.</p>
-      <p>When a parent uses the system share sheet, the share image (and any photo or recording they confirm adding) can leave this device through the app they choose. We do not collect or upload that content.</p>
+      <h3>What stays strictly on the device</h3>
+      <p>All preferences, learning progress, drawings, family photos, and voice recordings are stored <strong>strictly in private on-device app storage</strong> and are never uploaded to our servers:</p>
+      <ul>
+        <li><strong>Learning progress &amp; child profiles:</strong> On iOS, stored locally in UserDefaults (keys including <code>yuebun-sikzi-state-v2</code> and <code>yuebun.wordtram.progress</code>) and local app files. On Android, stored locally in a private Room database, Jetpack DataStore, and private app files (covering up to 3 child profiles with optional label and age band, script and voice settings, flashcard and stroke progress, station history and stickers, Magic Drawing creations, ABC, 123, Colours &amp; Shapes, Rainbow Music Room milestones, daily free-play quota, eye-care rest timer, and a local Pro entitlement cache). Subscription validity is always authoritative from Apple StoreKit or Google Play Billing on the device.</li>
+        <li><strong>Family photos:</strong> On iOS, saved as 1024 px EXIF/GPS-stripped JPEGs in <code>Application Support/family-photos</code> (excluded from iCloud backup). On Android, selected exclusively through the Android System Photo Picker (<code>PickVisualMedia</code>) with <strong>zero</strong> gallery or storage permissions (<code>READ_MEDIA_IMAGES</code> / <code>READ_EXTERNAL_STORAGE</code> are never requested), cropped locally and stripped of EXIF/GPS metadata into <code>filesDir/family_photos</code>. Photos are never uploaded.</li>
+        <li><strong>Microphone &amp; voice:</strong> On iOS, optional “say a word to wake a passenger” speech recognition enforces on-device processing (<code>requiresOnDeviceRecognition</code>) and never saves or uploads audio. Optional parent voice recordings in Family Studio (on Android, <code>RECORD_AUDIO</code> is declared optional with <code>hardware.microphone required="false"</code> and requested only after passing Parent Gate when tapping Record) are saved strictly in private on-device storage (<code>filesDir/home_voice</code>) and never uploaded.</li>
+        <li><strong>Offline exports &amp; system share sheet:</strong> After passing Parent Gate, a parent may generate offline printable PDF worksheets, keepsake postcard PNGs, 10-second family jigsaw MP4 clips, or station recaps and share them via the OS share sheet. Content leaves the device only through the app the parent explicitly chooses; we never collect or upload it.</li>
+      </ul>
+      <p>The app never asks for a child’s real full name, email, phone number, or location, and does not use the camera or location services.</p>
 
-      <h3>Speech</h3>
-      <p>Speech stays on the device and is not uploaded. Cantonese on the word cards can play a sound file shipped inside the app (a studio pre-record, not a live person). Putonghua and English use the iPhone’s own voice (AVSpeechSynthesizer). Playing those sounds does not use the microphone.</p>
+      <h3>Speech &amp; audio</h3>
+      <p>Speech and music run locally on the device and are never uploaded. Bundled studio recordings (Cantonese, Mandarin, Taiwan Mandarin, and British English) play offline from inside the app, supplemented where needed by system on-device speech synthesis (iOS <code>AVSpeechSynthesizer</code> / Android <code>TextToSpeech</code>) and local on-device <code>AudioTrack</code> synthesis in the Rainbow Music Room. Playing audio never uses the microphone.</p>
 
-      <h3>Purchases</h3>
-      <p>Apple processes the payment. We do not receive card numbers, billing addresses, or other payment details.</p>
-      <p>What is for sale now is an auto-renewing subscription: yearly <code>app.yuebun.sikzi.pro.yearly</code>, and monthly <code>app.yuebun.sikzi.pro.monthly</code>. There is no trial. The subscription keeps renewing until you cancel it with Apple. The older lifetime product <code>app.yuebun.sikzi.pro.lifetime</code> is no longer for sale. If Apple still honours an old receipt, that receipt can still turn Pro on.</p>
-      <p>The only automatic network use is Apple StoreKit, for the subscription price, a purchase, restore, and manage. The app does not receive card data. That is Apple’s service. If the price does not come back, the page stays blank.</p>
+      <h3>Purchases &amp; subscriptions</h3>
+      <p>All payments are processed directly by Apple (iOS) or Google Play (Android). We never receive card numbers, billing addresses, or payment credentials.</p>
+      <ul>
+        <li><strong>iOS (App Store / StoreKit):</strong> Auto-renewing yearly (<code>app.yuebun.sikzi.pro.yearly</code>) and monthly (<code>app.yuebun.sikzi.pro.monthly</code>) subscriptions renew automatically until cancelled with Apple. Legacy lifetime receipts (<code>app.yuebun.sikzi.pro.lifetime</code>) remain honoured if validated by Apple.</li>
+        <li><strong>Android (Google Play Billing):</strong> Auto-renewing subscription <code>tiny_tram_pro</code> with base plan <code>yearly-plan</code> (including 7-day free trial offer <code>free-trial-7d</code>, subject to Google Play eligibility and checkout confirmation) and base plan <code>monthly-plan</code>. Renews automatically until cancelled in Google Play.</li>
+      </ul>
+      <p>The only automatic network communication performed by the app is with Apple StoreKit or Google Play Billing to query local prices, complete or acknowledge purchases, handle pending transactions, restore entitlements, and open official subscription management or promo redemption screens.</p>
 
       <h3>Parent gate</h3>
-      <p>Before the actions below, the app shows an addition sum. A parent adds two single digits. The sum is at least 10, so one digit is never enough. After a correct answer, tap OK.</p>
+      <p>Before any adult action below, the app presents a single-digit addition challenge (sum 10–18) requiring explicit confirmation via the OK button (never auto-submitted):</p>
       <ul>
-        <li>Opening Parent settings from the gear on the home screen. That answer can be reused for ordinary screen changes for about 90 seconds.</li>
-        <li>Opening the paywall, buying, restoring purchases, or managing the subscription.</li>
-        <li>Opening the in-app terms and privacy page.</li>
-        <li>Deleting progress on this device.</li>
+        <li>Opening Parent Center / Settings</li>
+        <li>Opening the paywall, purchasing, restoring purchases, managing subscriptions, or redeeming promo/offer codes</li>
+        <li>Viewing in-app privacy/terms or opening this external privacy/support page (opened only after passing Parent Gate)</li>
+        <li>Exporting PDF worksheets, keepsake postcards, or 10-second family videos</li>
+        <li>Recording parent voice clips or deleting all local progress, photos, and recordings</li>
       </ul>
-      <p>Purchase, restore, the paywall, manage subscription, terms, privacy, and delete progress each ask again. They do not reuse the 90 seconds.</p>
 
       <h3>Children’s privacy</h3>
-      <p>COPPA (United States): we do not collect personal information from children. There is no child account, no advertising, no behavioural advertising, and no third-party tracking. A parent makes a purchase through Apple.</p>
-      <p>Practices aimed at Apple’s Kids category: purchases and parent controls sit behind the parent gate, there are no third-party ads or analytics, and this version does not link out to websites. This policy does not mean Apple has already approved the app in the Kids category.</p>
-      <p>Hong Kong Personal Data (Privacy) Ordinance (Cap. 486): the app does not send personal data to us, so we do not hold a child’s personal data collected from the app. If you contact us by the email or GitHub Issues link below, what you send is data you choose to give. Email is kept by the mail service that receives it. GitHub Issues are kept by GitHub under GitHub’s terms. Please do not put a child’s full name, or other personal details, in an email or an issue if you can avoid it.</p>
+      <p><strong>COPPA (United States):</strong> We do not collect personal information from children. There are no child accounts, no ads, no behavioural advertising, and no third-party trackers. Purchases are completed by an adult via Apple or Google Play.</p>
+      <p><strong>Apple Kids Category &amp; Google Play Families Policy:</strong> Designed for ages 5 and under and family co-play. Purchases, parent settings, exports, and external links sit behind the Parent Gate, with zero ads, zero tracking SDKs, and <code>AD_ID</code> explicitly removed on Android.</p>
+      <p><strong>Hong Kong PDPO (Cap. 486):</strong> Because the app transmits no personal data to us, we hold no child personal data collected from the app. If you email us or open a GitHub Issue, please avoid including a child’s full name or sensitive personal details.</p>
 
       <h3>How to delete data</h3>
       <ol>
-        <li>In the app: the gear on the home screen, pass the parent gate, open Parent settings, then tap “Delete progress on this device”. The app asks the parent gate again, then deletes the on-device UserDefaults data, any leftover <code>yuebun.playland.progress</code> key, and the family-photo files, and returns to the welcome screen.</li>
-        <li>Delete the app: removing Tiny Tram from the iPhone removes the local data with it.</li>
+        <li><strong>One-tap deletion in the app:</strong> Open Parent Center / Settings (pass Parent Gate), tap “Delete progress on this device / Delete all learning progress &amp; recordings”, and pass Parent Gate again to permanently erase all local preferences, learning progress, drawings, family photos, and voice clips and reset to onboarding.</li>
+        <li><strong>Uninstall the app:</strong> Removing Tiny Tram from your iPhone, iPad, or Android device permanently deletes all local data stored inside the app.</li>
       </ol>
-      <p>A parent can delete the on-device data. That does not cancel the Apple subscription. After local progress is cleared, the app asks Apple again whether this device still has a purchase. If the same Apple ID still owns the subscription, Pro can show as on again. To stop paying, cancel in Apple’s subscription list. The steps are on the <a href="support.html#en">support page</a>.</p>
+      <p>Deleting local data or uninstalling the app does not cancel an active Apple or Google Play subscription. To stop renewals, cancel in your platform store’s subscription settings as described on the <a href="support.html#en">support page</a>.</p>
 
       <h3>Contact</h3>
       <p>Email: <a href="mailto:sisiyeung1126@icloud.com">sisiyeung1126@icloud.com</a></p>
@@ -189,7 +202,7 @@
     </article>
 
     <footer>
-      <p>Effective 2026-10-26. <a href="support.html">Support</a></p>
+      <p>Effective 2026-12-27 · iOS &amp; Android (<code>app.yuebun.sikzi</code>) · <a href="support.html">Support</a></p>
     </footer>
   </div>
 </body>
