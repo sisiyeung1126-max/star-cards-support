@@ -23,8 +23,58 @@
   box-shadow: 0 8px 20px rgba(236, 168, 39, 0.42);
 }
 
+.steps-card {
+  margin-top: 16px;
+  padding: 14px 16px;
+  background: #f3f9f5;
+  border: 1.5px solid #bfe0cc;
+  border-radius: 16px;
+  text-align: left;
+}
+
+.steps-title {
+  margin: 0 0 10px;
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--navy);
+  text-align: center;
+}
+
+.steps-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.steps-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--navy);
+  font-weight: 600;
+}
+
+.step-num {
+  flex: 0 0 22px;
+  height: 22px;
+  border-radius: 999px;
+  background: #1f7a55;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1px;
+}
+
 .gift-bonus {
-  margin-top: 18px;
+  margin-top: 16px;
   padding: 14px 16px;
   background: #fdf9ef;
   border: 1.5px dashed var(--gold);
