@@ -276,6 +276,26 @@ h1 {
   margin-bottom: 0;
 }
 
+.roadmap-bar {
+  margin-top: 16px;
+  padding: 12px 14px;
+  background: #f2f8f5;
+  border: 1px solid #bfe0d1;
+  border-radius: 14px;
+  text-align: center;
+}
+
+.roadmap-link {
+  color: #1e6b4f;
+  font-size: 13.5px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.roadmap-link:hover {
+  text-decoration: underline;
+}
+
 .footer {
   margin-top: 16px;
   text-align: center;

@@ -25,7 +25,8 @@
       qrTitle: "用電腦睇緊？或者想面交送畀朋友？",
       qrBody: "直接用 iPhone 或 iPad 原生相機掃描左邊二維碼，即刻彈出 Apple 官方免費兌換視窗。",
       stack: "小驚喜提示：如你的 Apple ID 從未試用過 Tiny Tram Pro 年費，Apple 可能會自動將「7 日標準免費試用」與「14 日親友碼」疊加（合共長達 21 日免費），實際免費日數請以 Apple 兌換視窗顯示為準。",
-      legal: "免費體驗期滿後將自動銜接年費訂閱（Tiny Tram Pro），你可隨時於 iPhone「設定 → Apple ID → 訂閱項目」取消，不收取任何費用。本頁零廣告、零第三方追蹤、不設 Cookie。"
+      legal: "免費體驗期滿後將自動銜接年費訂閱（Tiny Tram Pro），你可隨時於 iPhone「設定 → Apple ID → 訂閱項目」取消，不收取任何費用。本頁零廣告、零第三方追蹤、不設 Cookie。",
+      roadmap: "家有 5–6 歲（K3）或小學生？睇睇同一爸爸製作嘅 2–12 歲升小銜接路線圖 →"
     },
     tw: {
       htmlLang: "zh-Hant-TW",
@@ -49,7 +50,8 @@
       qrTitle: "使用電腦瀏覽？或想面對面分享給親友？",
       qrBody: "直接用 iPhone 或 iPad 相機掃描左側 QR Code，即可開啟 Apple 官方免費兌換視窗。",
       stack: "貼心提示：若您的 Apple ID 從未試用過 Tiny Tram Pro 年費，Apple 可能會自動疊加「7 天標準試用」與「14 天親友碼」（最長 21 天免費），實際天數請以 Apple 兌換畫面為準。",
-      legal: "免費體驗期滿後將自動續訂年費方案（Tiny Tram Pro），您可隨時於 iPhone「設定 → Apple ID → 訂閱項目」取消。本頁零廣告、零追蹤、不使用 Cookie。"
+      legal: "免費體驗期滿後將自動續訂年費方案（Tiny Tram Pro），您可隨時於 iPhone「設定 → Apple ID → 訂閱項目」取消。本頁零廣告、零追蹤、不使用 Cookie。",
+      roadmap: "家有 5–6 歲（大班）或國小生？查看同一開發者的 2–12 歲升小銜接路線圖 →"
     },
     sc: {
       htmlLang: "zh-Hans",
@@ -73,7 +75,8 @@
       qrTitle: "正在用电脑看？或想当面分享给朋友？",
       qrBody: "直接用 iPhone 或 iPad 相机扫描左侧二维码，即可弹出 Apple 官方免费兑换窗口。",
       stack: "小惊喜提示：如果您的 Apple ID 从未试用过 Tiny Tram Pro 年费，Apple 可能会自动叠加「7 天标准试用」与「14 天亲友码」（最长 21 天免费），实际天数以 Apple 兑换窗口显示为准。",
-      legal: "免费体验期满后将自动续订年费（Tiny Tram Pro），您可随时在 iPhone「设置 → Apple ID → 订阅」中取消。本页零广告、零第三方追踪、不使用 Cookie。"
+      legal: "免费体验期满后将自动续订年费（Tiny Tram Pro），您可随时在 iPhone「设置 → Apple ID → 订阅」中取消。本页零广告、零第三方追踪、不使用 Cookie。",
+      roadmap: "家有 5–6 岁或小学生？查看同一爸爸制作的 2–12 岁幼小衔接路线图 →"
     },
     en: {
       htmlLang: "en",
@@ -97,7 +100,8 @@
       qrTitle: "On desktop or sharing in person?",
       qrBody: "Point your iPhone or iPad Camera at this QR code to open Apple's native free redemption sheet.",
       stack: "Good to know: If your Apple ID has never tried Tiny Tram Pro Yearly before, Apple may stack the standard 7-day trial with this 14-day family pass (up to 21 days free). Exact dates always appear in Apple's confirmation sheet.",
-      legal: "After the free period ends, Tiny Tram Pro auto-renews yearly unless cancelled anytime in iOS Settings > Apple ID > Subscriptions. Zero ads, zero tracking, zero cookies."
+      legal: "After the free period ends, Tiny Tram Pro auto-renews yearly unless cancelled anytime in iOS Settings > Apple ID > Subscriptions. Zero ads, zero tracking, zero cookies.",
+      roadmap: "Have a 5–6 yr old or primary sibling? Explore our Ages 2–12 Ad-Free Learning Roadmap →"
     }
   };
 
@@ -133,7 +137,8 @@
     "t-qr-title": "qrTitle",
     "t-qr-body": "qrBody",
     "t-stack": "stack",
-    "t-legal": "legal"
+    "t-legal": "legal",
+    "t-roadmap": "roadmap"
   };
 
   function applyLang(code) {
