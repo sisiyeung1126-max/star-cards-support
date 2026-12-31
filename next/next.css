@@ -186,6 +186,27 @@ h1 {
 .tag-gold { background: var(--gold-light); color: var(--gold-deep); }
 .tag-green { background: var(--tram-green-bg); color: var(--tram-green); }
 .tag-sky { background: var(--sky-bg); color: var(--sky); }
+.tag-plum { background: #f3eaf8; color: #5b2c7c; }
+
+.app-icon-badge {
+  flex: 0 0 68px;
+  width: 68px;
+  height: 68px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(145deg, #6b3b8c 0%, #3d1f59 100%);
+  color: #fff6dd;
+  font-size: 30px;
+  font-weight: 800;
+  box-shadow: 0 6px 14px rgba(59, 31, 89, 0.22);
+}
+
+.btn-plum {
+  background: #5b2c7c;
+  color: #ffffff;
+}
 
 .stop-card h2 {
   margin: 0;
